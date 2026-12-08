@@ -1,0 +1,1 @@
+ open curly bracket, then on new lines, in quotes name, colon, in quotes my-bot, comma. Next line, in quotes version, colon, in quotes 1.0.0, comma. Then, in quotes scripts, colon, open curly bracket, newline, in quotes start, colon, in quotes node index js, close curly bracket, and finally, close curly bracket.
